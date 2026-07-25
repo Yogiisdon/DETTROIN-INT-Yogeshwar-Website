@@ -1,6 +1,6 @@
 .admissions__row {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: 64px;
   align-items: start;
 }
@@ -39,7 +39,7 @@
 
 .admissions__form-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 20px;
 }
 
@@ -86,6 +86,6 @@
 }
 
 @media (max-width: 900px) {
-  .admissions__row { grid-template-columns: 1fr; gap: 40px; }
-  .admissions__form-grid { grid-template-columns: 1fr; }
+  .admissions__row { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .admissions__form-grid { grid-template-columns: minmax(0, 1fr); }
 }

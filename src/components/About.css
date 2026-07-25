@@ -1,6 +1,6 @@
 .about__row {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   gap: 72px;
   align-items: start;
 }
@@ -78,5 +78,5 @@
 }
 
 @media (max-width: 900px) {
-  .about__row { grid-template-columns: 1fr; gap: 40px; }
+  .about__row { grid-template-columns: minmax(0, 1fr); gap: 40px; }
 }

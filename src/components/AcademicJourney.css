@@ -1,6 +1,6 @@
 .journey__rail {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0;
   border-top: 2px solid var(--ink);
 }
@@ -70,7 +70,7 @@
 
 @media (max-width: 980px) {
   .journey__rail {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     border-top: none;
   }
   .journey__stage {

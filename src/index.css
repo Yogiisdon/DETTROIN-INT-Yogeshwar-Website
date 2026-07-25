@@ -30,7 +30,7 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
 
 body {
   margin: 0;
@@ -40,6 +40,8 @@ body {
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  width: 100%;
 }
 
 img { max-width: 100%; display: block; }
@@ -58,19 +60,20 @@ textarea:focus-visible {
 }
 
 .skip-link {
-  position: absolute;
-  left: -9999px;
-  top: 0;
+  position: fixed;
+  left: 12px;
+  top: -60px;
   background: var(--crimson);
   color: var(--parchment);
   padding: 12px 20px;
   z-index: 1000;
   font-weight: 600;
-  border-radius: 0 0 4px 0;
+  border-radius: 4px;
+  transition: top 0.15s ease;
 }
 
 .skip-link:focus {
-  left: 0;
+  top: 12px;
 }
 
 h1, h2, h3, h4 {

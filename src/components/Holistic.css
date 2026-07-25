@@ -5,7 +5,7 @@
 
 .holistic__row {
   display: grid;
-  grid-template-columns: 100px 1fr;
+  grid-template-columns: 100px minmax(0, 1fr);
   gap: 24px;
   padding: 34px 0;
   border-top: 1px solid var(--line);
@@ -44,6 +44,6 @@
 }
 
 @media (max-width: 700px) {
-  .holistic__row { grid-template-columns: 56px 1fr; }
+  .holistic__row { grid-template-columns: 56px minmax(0, 1fr); }
   .holistic__glyph { font-size: 30px; }
 }

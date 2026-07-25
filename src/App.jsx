@@ -13,16 +13,19 @@ import Footer from "./components/Footer";
 export default function App() {
   return (
     <>
+      <a href="#main" className="skip-link">Skip to main content</a>
       <Navbar />
-      <Hero />
-      <About />
-      <AcademicJourney />
-      <WhyUs />
-      <Holistic />
-      <Testimonials />
-      <Values />
-      <FAQ />
-      <Admissions />
+      <main id="main">
+        <Hero />
+        <About />
+        <AcademicJourney />
+        <WhyUs />
+        <Holistic />
+        <Testimonials />
+        <Values />
+        <FAQ />
+        <Admissions />
+      </main>
       <Footer />
     </>
   );

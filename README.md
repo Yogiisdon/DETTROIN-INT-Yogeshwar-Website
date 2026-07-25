@@ -1,16 +1,75 @@
-# React + Vite
+# Excellence International School — Website Redesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Dettroin Full Stack Developer Internship — Round 1 Submission
+(Website Redesign Challenge)
 
-Currently, two official plugins are available:
+## Candidate Details
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Full Name:** _[ADD YOUR FULL NAME]_
+- **Intern ID:** _[ADD YOUR INTERN ID]_
+- **Email Address:** yogeshwarsingh847@gmail.com
+- **GitHub Username:** Yogiisdon
+- **Selected Website:** [excellenceinternationalschool.com](https://excellenceinternationalschool.com/)
+- **Live Demo Link:** _[ADD YOUR VERCEL DEPLOYMENT URL AFTER DEPLOYING]_
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19** (Vite build tooling)
+- **Plain CSS** with a custom design-token system (CSS variables) — no UI framework, hand-built layout
+- **Google Fonts:** Fraunces (display serif) + Inter (body sans)
+- Deployed on **Vercel**
 
-## Expanding the Oxlint configuration
+## About This Redesign
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The original site is a simple, dense informational page. This redesign keeps
+every piece of real content — programs, mission, contact details, testimonials —
+but rebuilds the presentation around an editorial, prospectus-style layout
+inspired by the clean, confident, typography-led design language used by
+elite university admissions sites (large serif headlines, generous
+whitespace, a restrained crimson/gold academic palette, and structured grid
+sections) rather than a generic template.
+
+## Key Improvements Made
+
+- **Visual identity:** introduced a cohesive design system (color tokens,
+  serif/sans type pairing, consistent spacing scale) instead of default
+  browser styling.
+- **Information architecture:** grouped content into clear sections —
+  Hero, About, Academic Stages, Why Us, Life at EIS, Testimonials,
+  Values, FAQ, Admissions, Footer — each reachable from a sticky nav.
+- **Signature "Academic Journey" module:** a stepped rail visualizing the
+  real Pre-Primary → Primary → Middle School progression, instead of a
+  flat bullet list.
+- **Responsiveness:** fully responsive from 320px mobile up through large
+  desktop, verified at 320 / 375 / 414 / 768 / 820 / 1024 / 1280 / 1440px
+  with zero horizontal overflow.
+- **Accessibility:** skip-to-content link, visible focus states on all
+  interactive elements, semantic landmarks (`header`, `main`, `footer`),
+  descriptive form labels.
+- **Performance:** minimal dependency footprint (no CSS framework), trimmed
+  font weights, `preconnect` hints for font loading, production build
+  ~66KB gzipped JS.
+- **Functional admissions enquiry form** with client-side validation and a
+  confirmation state (ready to be wired to a real backend/email service).
+- **Interactive FAQ accordion** answering the questions prospective parents
+  actually ask.
+
+## Running Locally
+
+```bash
+npm install
+npm run dev       # start dev server
+npm run build     # production build
+npm run preview   # preview the production build
+```
+
+## Project Structure
+
+```
+src/
+  components/     # one component + one stylesheet per section
+  index.css       # design tokens + global styles
+  App.jsx         # page composition
+public/
+  favicon.svg
+```

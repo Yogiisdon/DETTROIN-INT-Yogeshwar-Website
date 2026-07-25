@@ -1,0 +1,82 @@
+.about__row {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 72px;
+  align-items: start;
+}
+
+.about h2 {
+  font-size: clamp(26px, 3vw, 36px);
+  margin-top: 10px;
+  max-width: 460px;
+}
+
+.about__body {
+  margin-top: 20px;
+  color: var(--ink-soft);
+  font-size: 16.5px;
+  max-width: 480px;
+}
+
+.about__vision {
+  margin-top: 32px;
+  padding-left: 20px;
+  border-left: 3px solid var(--gold);
+}
+
+.about__vision-label {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-style: italic;
+  color: var(--crimson);
+  margin-bottom: 6px;
+}
+
+.about__vision p {
+  font-family: var(--font-display);
+  font-size: 19px;
+  line-height: 1.5;
+  max-width: 420px;
+}
+
+.about__card {
+  background: var(--ink);
+  color: var(--parchment);
+  border-radius: 6px;
+  padding: 40px 36px;
+}
+
+.about__card-label {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 15px;
+  color: var(--gold-soft);
+}
+
+.about__mission {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+}
+
+.about__mission li {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid rgba(250, 246, 239, 0.14);
+  font-size: 15.5px;
+  font-weight: 500;
+}
+
+.about__mission-index {
+  font-family: var(--font-display);
+  color: var(--gold-soft);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .about__row { grid-template-columns: 1fr; gap: 40px; }
+}

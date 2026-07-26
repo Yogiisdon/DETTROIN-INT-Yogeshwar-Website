@@ -10,7 +10,7 @@ Dettroin Full Stack Developer Internship — Round 1 Submission
 - **Email Address:** yogeshwarsingh847@gmail.com
 - **GitHub Username:** Yogiisdon
 - **Selected Website:** [excellenceinternationalschool.com](https://excellenceinternationalschool.com/)
-- **Live Demo Link:** _[ADD YOUR VERCEL DEPLOYMENT URL AFTER DEPLOYING]_
+- **Live Demo Link:** https://dettroin-int-yogeshwar-website.vercel.app
 
 ## Technologies Used
 
